@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+openpyxl
+pdfplumber
+pymupdf
+spacy
+textblob
+scikit-learn
+rapidfuzz
+numpy
+pydantic
